@@ -1,2 +1,2 @@
-# new-repo
-it is aclass for new repo for timely
+# Python OOpd
+it is a class for new repo for timely
